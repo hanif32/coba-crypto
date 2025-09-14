@@ -1,0 +1,15 @@
+@import "tailwindcss/preflight";
+@import "tailwindcss/utilities";
+
+/* custom styles */
+:root {
+  --bg: #0f1a24;
+  --panel: #172431;
+  --accent: #22c55e;
+  --danger: #ef4444;
+}
+
+body {
+  background: var(--bg);
+  color: #e5e7eb;
+}
